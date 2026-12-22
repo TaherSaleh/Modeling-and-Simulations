@@ -37,6 +37,6 @@ A collection of my 3D models, assemblies, and technical drawings created in [Ons
 
 1. https://cad.onshape.com/documents/c3769dec6deb949e095c9447/w/536c443f495318de2f4cdbc7/e/830bc7fff16d698765e48897?renderMode=0&uiState=6b03760c0c68db9c2e570546
 2. https://cad.onshape.com/documents/0b691ad0a0d00fa933b6a533/w/de10b72106998d726b709a5c/e/2763d32d8ddc53e4a5a972fd?renderMode=0&uiState=6b037e57f4129f69eaccbbff
-3. coming soon: .............
-4. coming soon: ...................
+3. https://cad.onshape.com/documents/d8e64b4c094eef730dfe643d/w/8a7b56fb5b960504747138d9/e/a4a4b703faff6ac759e34e86
+4. https://cad.onshape.com/documents/302a15c99fb3a1304ca99dfc/w/5da9c8d00f7663b139d90053/e/52fa4a14a3b1abf72ee35ae9?renderMode=0&uiState=6b2aee433c82a157938854cd
 5. https://cad.onshape.com/documents/72019b6c988d12db0db18d80/w/e96288df6bdf5093f25ada07/e/08be76b92cccb59dfb68cc07?renderMode=0&uiState=6b2a5450d26d952aa06ecbb9
